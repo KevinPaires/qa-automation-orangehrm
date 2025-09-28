@@ -57,7 +57,7 @@ QA_automation_orangeHRM/
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/KevinPaires/QA_Automation_OrangeHRM.git
    cd QA_automation_orangeHRM
    ```
 
